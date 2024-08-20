@@ -49,9 +49,7 @@
 평가자가 답변해준 Keyword를 기반으로 Langgraph의 addConditionalEdges 활용하여 어떤 로직으로 흘러갈지 (Rag, Non Rag) 분기가 가능함. 
 
 
-![image](https://github.com/user-attachments/assets/ee5b186d-ab50-4d82-a44f-34358f1f08d3)
-
-
+![image](https://github.com/user-attachments/assets/58e91a23-0845-43d1-b132-2018e361c7cc)
 
 
 추후 계속 작성
